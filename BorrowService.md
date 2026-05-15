@@ -34,7 +34,7 @@ The `borrowservice` manages the lifecycle of borrowing transactions for library 
 ## Key Components
 - **BorrowController**: Handles borrowing requests and credit checks.
 - **WaitlistController**: Manages reservations for out-of-stock items.
-- **NotificationEventPublisher**: Sens events to RabbitMQ when an item is borrowed or returned, triggering notifications.
+- **NotificationEventPublisher**: Sends events to RabbitMQ when an item is borrowed or returned, triggering notifications.
 - **Credit Scoring Logic**: Internal logic that updates user "trust" based on on-time returns vs overdue returns.
 
 ## Dependencies
